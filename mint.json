@@ -1,6 +1,6 @@
 {
   "$schema": "https://mintlify.com/schema.json",
-  "name": "Starter Kitt",
+  "name": "StrawPoll",
   "logo": {
     "dark": "/logo/dark.svg",
     "light": "/logo/light.svg"
