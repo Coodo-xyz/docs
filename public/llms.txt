@@ -13,6 +13,7 @@
 - [Premium](https://docs.coodo.xyz/premium/): free and Premium limits
 - [Commands](https://docs.coodo.xyz/commands/): every command
 - [I can't see the commands](https://docs.coodo.xyz/help/commands-not-showing/)
+- [The bot can't post in a channel](https://docs.coodo.xyz/help/missing-permissions/)
 - [Change the bot's language](https://docs.coodo.xyz/help/language/)
 - [Command permissions](https://docs.coodo.xyz/help/permissions/)
 

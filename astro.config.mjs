@@ -33,7 +33,12 @@ export default defineConfig({
         { label: 'Reference', items: ['commands'] },
         {
           label: 'Help',
-          items: ['help/commands-not-showing', 'help/language', 'help/permissions'],
+          items: [
+            'help/commands-not-showing',
+            'help/missing-permissions',
+            'help/language',
+            'help/permissions',
+          ],
         },
       ],
     }),

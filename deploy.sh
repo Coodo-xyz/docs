@@ -8,5 +8,6 @@ cd "$(dirname "$0")"
 git pull --ff-only
 npm ci --no-audit --no-fund
 ASTRO_TELEMETRY_DISABLED=1 npm run build
+# serve reads the files on each request: no pm2 reload (it cut the site
+# for ~2 s with 502s)
 rsync -a --delete -e "ssh -i $HOME/.ssh/strawpoll_vps" dist/ strawpoll@192.168.1.60:Docs/dist/
-ssh -i "$HOME/.ssh/strawpoll_vps" strawpoll@192.168.1.60 'pm2 reload Docs'

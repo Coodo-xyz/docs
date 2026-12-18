@@ -17,7 +17,7 @@ npm run dev
 sh deploy.sh
 ```
 
-It pulls `main`, builds the static site and sends `dist/` to the strawpoll VM, where pm2 serves it (app `Docs`, `serve` on port 3006) behind the Cloudflare tunnel.
+It pulls `main`, builds the static site and sends `dist/` to the strawpoll VM, where pm2 serves it (app `Docs`, `serve` on port 3006) behind the Cloudflare tunnel. No restart needed: `serve` reads the files on each request.
 
 ## Versions
 

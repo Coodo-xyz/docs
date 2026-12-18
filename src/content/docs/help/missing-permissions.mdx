@@ -1,0 +1,44 @@
+---
+title: "The bot can't post in a channel"
+description: "Give StrawPoll the permissions it needs in that channel."
+---
+
+import { Steps } from '@astrojs/starlight/components';
+
+When StrawPoll says it can't send the poll in the chosen channel, it is missing a permission there. In that channel, StrawPoll needs:
+
+- View Channel
+- Send Messages
+- Send Messages in Threads
+- Manage Messages
+- Embed Links
+- Attach Files
+- Use External Emojis
+
+## Fix it
+
+<Steps>
+
+1. **Open the channel settings**
+
+   Right-click the channel (long press on mobile), then **Edit Channel > Permissions**.
+
+2. **Select StrawPoll**
+
+   Add the **StrawPoll** role (or the bot itself) if it is not in the list.
+
+3. **Allow the permissions**
+
+   Turn on the permissions above. A red cross on one of them, here or on a category above the channel, blocks the bot.
+
+4. **Try again**
+
+   Run your command again in that channel.
+
+</Steps>
+
+:::tip
+Inviting the bot again with all the permissions it asks for, from [invite.coodo.xyz](https://api.coodo.xyz/go/invite?src=docs), fixes the server-wide permissions. Channel settings can still block it, so check them too.
+:::
+
+Still stuck? Ask on our [support server](https://discord.coodo.xyz).
