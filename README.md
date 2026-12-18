@@ -1,32 +1,12 @@
-# Mintlify Starter Kit
+# StrawPoll documentation
 
-Click on `Use this template` to copy the Mintlify starter kit. The starter kit contains examples including
+Source of https://docs.coodo.xyz, the user documentation of the StrawPoll Discord bot by Coodo.
 
-- Guide pages
-- Navigation
-- Customizations
-- API Reference pages
-- Use of popular components
+Pages are `.mdx` files, the site settings and navigation live in `docs.json`. Every push to `main` is deployed by Mintlify.
 
-### Development
-
-Install the [Mintlify CLI](https://www.npmjs.com/package/mintlify) to preview the documentation changes locally. To install, use the following command
+Preview locally:
 
 ```
-npm i -g mintlify
+npm i -g mint
+mint dev
 ```
-
-Run the following command at the root of your documentation (where mint.json is)
-
-```
-mintlify dev
-```
-
-### Publishing Changes
-
-Install our Github App to autopropagate changes from youre repo to your deployment. Changes will be deployed to production automatically after pushing to the default branch. Find the link to install on your dashboard. 
-
-#### Troubleshooting
-
-- Mintlify dev isn't running - Run `mintlify install` it'll re-install dependencies.
-- Page loads as a 404 - Make sure you are running in a folder with `mint.json`

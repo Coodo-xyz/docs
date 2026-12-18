@@ -1,0 +1,27 @@
+---
+title: "Scheduled polls"
+description: "Write a poll now, StrawPoll posts it later."
+---
+
+Type `/poll schedule`. The poll is posted automatically at the time you choose.
+
+## Options
+
+| Option | What it does |
+| --- | --- |
+| `start_at` | When to post the poll: a delay such as `30m`, `2h` or `1d`, or a date such as `2026-06-20 14:00`. |
+| `channel` | The channel where the poll is posted. |
+| `title` | The question. |
+| `maxchoices` | How many choices a member can pick, from 1 to 10. |
+| `anonymous` | `True`: results show counts only, never who voted. |
+| `hideresults` | `True`: results hidden while the poll is in progress. |
+| `choice1` to `choice10` | The choices, two at least. |
+| `timezone` | The timezone of a date in `start_at`. Default: Europe/Paris. Start typing to search, for example `New York` or `UTC`. |
+
+## Cancel a scheduled poll
+
+`/poll schedule-cancel` and pick the poll in `id`, before it is posted.
+
+## How many?
+
+You can have 2 scheduled polls waiting at a time, 10 with [Premium](/premium).

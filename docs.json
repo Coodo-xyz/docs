@@ -1,0 +1,60 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "StrawPoll",
+  "description": "StrawPoll: polls for Discord, by Coodo.",
+  "colors": {
+    "primary": "#4F4FFF",
+    "light": "#8080FF",
+    "dark": "#4F4FFF"
+  },
+  "favicon": "/favicon.png",
+  "logo": {
+    "light": "/logo/coodo.png",
+    "dark": "/logo/coodo.png",
+    "href": "https://docs.coodo.xyz"
+  },
+  "appearance": {
+    "default": "dark"
+  },
+  "navbar": {
+    "links": [
+      { "label": "Dashboard", "href": "https://dashboard.coodo.xyz" },
+      { "label": "Support", "href": "https://discord.coodo.xyz" },
+      { "label": "Status", "href": "https://status.coodo.xyz" }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Invite StrawPoll",
+      "href": "https://api.coodo.xyz/go/invite?src=docs"
+    }
+  },
+  "navigation": {
+    "groups": [
+      { "group": "Get started", "pages": ["index", "quickstart"] },
+      {
+        "group": "Polls",
+        "pages": [
+          "polls/create",
+          "polls/manage",
+          "polls/quickpoll",
+          "polls/scheduled",
+          "polls/recurrent",
+          "polls/templates"
+        ]
+      },
+      { "group": "Premium", "pages": ["premium"] },
+      { "group": "Reference", "pages": ["commands"] },
+      {
+        "group": "Help",
+        "pages": ["help/commands-not-showing", "help/language", "help/permissions"]
+      }
+    ]
+  },
+  "footer": {
+    "socials": {
+      "discord": "https://discord.coodo.xyz",
+      "github": "https://github.com/Coodo-xyz"
+    }
+  }
+}

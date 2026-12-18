@@ -1,0 +1,65 @@
+---
+title: "Create a poll"
+description: "Every option of /poll create."
+---
+
+Type `/poll create` in any channel of a server where StrawPoll is installed.
+
+<Tip>
+  The optional options appear when you place your cursor at the end of the command line.
+</Tip>
+
+## Required options
+
+| Option | What it does |
+| --- | --- |
+| `channel` | The channel where the poll is posted. |
+| `maxchoices` | How many choices a member can pick, from 1 (single answer) to 15. |
+| `anonymous` | `True`: results show counts only, never who voted. |
+| `hideresults` | Who can see the results, and when (see below). |
+| `title` | The question. |
+| `choice1`, `choice2` | The first two choices. |
+
+## Optional options
+
+| Option | What it does |
+| --- | --- |
+| `choice3` to `choice15` | Up to 15 choices in total. |
+| `time` | Ends the poll automatically after this delay (see below). |
+| `description` | A text under the title. |
+| `image` | An image shown in the poll. |
+| `role` | A role mentioned when the poll is posted, and notified when it closes. |
+| `changevote` | Let voters change or remove their vote. Default: `True`. |
+
+## Hide the results
+
+`hideresults` has three values:
+
+| Value | Who sees the results |
+| --- | --- |
+| `False` (default) | Everyone, live. |
+| `True` | Hidden until the poll closes. Until then, only you see them. |
+| `Admins` | Only you and the members who can manage the server, even after the poll closes. |
+
+## Set a timer
+
+With `time`, the poll closes on its own. Combine days (`d`), hours (`h`), minutes (`m`) and seconds (`s`).
+
+To close the poll in 1 day and 6 hours, write `1d6h`.
+
+<Check>
+  Valid examples: `5h`, `1d6h`, `30m`, `72h`, `2d12h30m`.
+</Check>
+
+<Warning>
+  Weeks are not a unit: write `7d`, not `1w`.
+</Warning>
+
+Without `time`, the poll stays open until you end it (see [Manage your polls](/polls/manage)).
+
+## Want a different poll?
+
+- Post it later: [Scheduled polls](/polls/scheduled).
+- Post it again and again: [Recurring polls](/polls/recurrent).
+- Post the same poll often: [Templates](/polls/templates).
+- Post a poll where StrawPoll is not installed: [/quickpoll](/polls/quickpoll).

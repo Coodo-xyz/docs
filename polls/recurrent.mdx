@@ -1,0 +1,71 @@
+---
+title: "Recurring polls"
+description: "The same poll, posted every day, week or month."
+---
+
+A recurring poll is posted again and again on a schedule: every day, on weekdays, every Friday at 20:00, every month.
+
+## Create a recurring poll
+
+Type `/recurrent-poll create`.
+
+| Option | What it does |
+| --- | --- |
+| `channel` | The channel where each poll is posted. |
+| `schedule` | How often the poll repeats: every day, weekdays (Mon to Fri), weekends, one day of the week, or every month (same date as the day you create it). |
+| `at` | The time of day the poll is posted, 24h format. Example: `20:00` |
+| `maxchoices` | How many choices a member can pick, from 1 to 14. |
+| `anonymous` | Hide who voted: results show counts only, never names. |
+| `hideresults` | Hide the results while the poll is open. |
+| `title`, `choice1` to `choice14` | The content of the poll, two choices at least. |
+| `description`, `image` | Optional, shown in each poll. |
+| `timezone` | The timezone of `at`. Default: Europe/Paris. Start typing to search, for example `New York` or `UTC`. |
+| `sendnow` | Also post the first poll right away. |
+
+<Tip>
+  The optional options appear when you place your cursor at the end of the command line.
+</Tip>
+
+## Close the polls
+
+A recurring poll stays open until it is closed with its **End the poll** button.
+
+With 💎 [Premium](/premium), on `/recurrent-poll edit`:
+
+- `autoclose`: each poll closes when the next one is posted, and the new poll shows how the previous one ended.
+- `closeafter`: each poll closes after a delay, same format as the timer of a poll, for example `30m`, `5h`, `1d6h` or `2d` (1 minute to 31 days). Use `closeafter: off` to remove it. If the next poll comes first, the previous one closes then.
+
+You can also choose this on the dashboard, in "Close each poll": never, when the next one is posted, or after a delay.
+
+## Change a recurring poll
+
+Use `/recurrent-poll edit` and pick your poll in `id`. You can change:
+
+| Option | What it does |
+| --- | --- |
+| `schedule`, `at`, `timezone` | When the poll is posted. |
+| `channel` | Where it is posted. |
+| `title`, `description`, `image` | Its content. |
+| `enddate` | Stop after this date, for example `2026-12-31` or `2026-12-31 20:00`. `off` to remove. |
+| `endafter` | Stop after this many more polls. `0` to remove. |
+| `autoclose` 💎 | Close the previous poll when the next one is posted, with a recap. |
+| `closeafter` 💎 | Close each poll after a delay (`off` to remove). |
+| `role` 💎 | A role mentioned each time the poll is posted. |
+| `removerole` | Stop mentioning a role. |
+
+You can also edit your recurring polls on the [dashboard](https://dashboard.coodo.xyz/user/recurrentpolls): title, description, image, time of day, days of the week, day of the month, how each poll closes, and pause or resume.
+
+## Other commands
+
+- `/recurrent-poll list`: your recurring polls and when each one is posted next.
+- `/recurrent-poll trigger`: post a poll right now, without changing the schedule.
+- `/recurrent-poll state`: pause (`active: False`) or resume (`active: True`) a recurring poll.
+- `/recurrent-poll delete`: delete a recurring poll. The polls already posted stay in the channel.
+
+## How many?
+
+You can have 2 recurring polls, 10 with [Premium](/premium).
+
+<Note>
+  The old `time` option (for example `1d6h`) no longer exists on recurring polls. The interval is set with `schedule` and `at`, and the close delay with `closeafter`.
+</Note>

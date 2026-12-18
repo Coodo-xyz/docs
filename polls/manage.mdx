@@ -1,0 +1,45 @@
+---
+title: "Manage your polls"
+description: "End, delete, see the results and the voters."
+---
+
+## Vote
+
+Members vote with the buttons under the poll. By default, voting again changes the vote, and pressing the same choice again removes it. To lock votes in, set `changevote` to `False` when you create the poll.
+
+## End a poll
+
+Press **End the poll** on the message, or run `/poll stop` and pick the poll in `id`. Only the creator of the poll can end it.
+
+A poll with a `time` option ends on its own.
+
+<Note>
+  Ending a poll keeps its results. It does not free a slot of your poll quota: only `/poll delete` does.
+</Note>
+
+## Delete a poll
+
+`/poll delete` and pick the poll in `id`. Only the creator of the poll can delete it.
+
+## See the results
+
+`/poll results` and pick the poll in `id`. If the poll hides its results, they stay hidden from the other members (see [Hide the results](/polls/create#hide-the-results)), but you always see them.
+
+Every poll also has its results page on the [dashboard](https://dashboard.coodo.xyz), under **My polls**.
+
+## See who voted
+
+Unless the poll was created with `anonymous` set to `True`:
+
+- polls with public results have a **👥 See voters** button,
+- the names are on the poll's page on the dashboard and in `/poll results`.
+
+An anonymous poll never shows names, not even to its creator.
+
+## Mention a role
+
+`/poll set-notify-role` picks a role to mention when the poll starts and when it ends. You can also set it when you create the poll, with the `role` option.
+
+## Your own colors 💎
+
+With [Premium](/premium), `/poll color` gives all your polls your server's color: pick one in the list, or `Custom` with a hex code such as `#FF8800`. `Default` brings back the standard color.
