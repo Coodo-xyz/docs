@@ -1,0 +1,42 @@
+---
+import Default from '@astrojs/starlight/components/SocialIcons.astro';
+
+const links = [
+  { label: 'Dashboard', href: 'https://dashboard.coodo.xyz' },
+  { label: 'Status', href: 'https://status.coodo.xyz' },
+];
+---
+
+<nav class="header-links" aria-label="Coodo">
+  {links.map((link) => <a href={link.href}>{link.label}</a>)}
+  <a class="invite" href="https://api.coodo.xyz/go/invite?src=docs">Invite StrawPoll</a>
+</nav>
+<Default />
+
+<style>
+  .header-links {
+    display: none;
+    align-items: center;
+    gap: 1rem;
+    font-size: var(--sl-text-sm);
+  }
+  .header-links a {
+    color: var(--sl-color-gray-2);
+    text-decoration: none;
+  }
+  .header-links a:hover {
+    color: var(--sl-color-white);
+  }
+  .header-links .invite {
+    color: #fff;
+    background: var(--sl-color-accent);
+    padding: 0.35rem 0.8rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+  }
+  @media (min-width: 50rem) {
+    .header-links {
+      display: flex;
+    }
+  }
+</style>

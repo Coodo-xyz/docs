@@ -1,0 +1,38 @@
+---
+title: "Quickstart"
+description: "Add StrawPoll to your server and post your first poll."
+---
+
+import { Steps, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+
+<Steps>
+
+1. **Invite the bot**
+
+   Open [invite.coodo.xyz](https://api.coodo.xyz/go/invite?src=docs), pick your server and confirm. You need the "Manage Server" permission on that server.
+
+   :::caution
+   Keep all the permissions the bot asks for. Without them, some features will not work (for example, the bot cannot post in a channel it cannot see).
+   :::
+
+2. **Create a poll**
+
+   In any channel, type `/poll create`. Fill in `channel`, `maxchoices` (1 for a single answer), `anonymous`, `hideresults`, `title` and at least two choices, then send.
+
+   :::tip
+   The optional options (more choices, `time`, `description`, `image`, `role`, `changevote`) appear when you place your cursor at the end of the command line.
+   :::
+
+3. **Watch the votes**
+
+   Members vote with the buttons under the poll. The results update live, unless you chose to hide them. You can also follow the poll on the [dashboard](https://dashboard.coodo.xyz).
+
+</Steps>
+
+## Next
+
+<CardGrid>
+  <LinkCard title="All poll options" href="/polls/create" description="Timer, hidden results, role mentions and more." />
+  <LinkCard title="Manage your polls" href="/polls/manage" description="End, delete, see the results and the voters." />
+</CardGrid>

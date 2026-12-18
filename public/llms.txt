@@ -1,0 +1,19 @@
+# StrawPoll
+
+> StrawPoll is a Discord bot by Coodo for polls: button votes, live results, scheduled and recurring polls. Free, with a Premium plan.
+
+- [StrawPoll](https://docs.coodo.xyz/): what it is, the two ways to use it
+- [Quickstart](https://docs.coodo.xyz/quickstart/): add the bot to a server, first poll
+- [Create a poll](https://docs.coodo.xyz/polls/create/): every option of /poll create
+- [Manage your polls](https://docs.coodo.xyz/polls/manage/): end, delete, results, voters
+- [/quickpoll](https://docs.coodo.xyz/polls/quickpoll/): a poll anywhere, from your account
+- [Scheduled polls](https://docs.coodo.xyz/polls/scheduled/): /poll schedule
+- [Recurring polls](https://docs.coodo.xyz/polls/recurrent/): /recurrent-poll
+- [Templates](https://docs.coodo.xyz/polls/templates/): /template
+- [Premium](https://docs.coodo.xyz/premium/): free and Premium limits
+- [Commands](https://docs.coodo.xyz/commands/): every command
+- [I can't see the commands](https://docs.coodo.xyz/help/commands-not-showing/)
+- [Change the bot's language](https://docs.coodo.xyz/help/language/)
+- [Command permissions](https://docs.coodo.xyz/help/permissions/)
+
+Support: https://discord.coodo.xyz

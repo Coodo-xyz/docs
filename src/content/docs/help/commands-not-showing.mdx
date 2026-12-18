@@ -1,0 +1,38 @@
+---
+title: "I can't see the commands"
+description: "Try these steps in order."
+---
+
+import { Steps } from '@astrojs/starlight/components';
+
+<Steps>
+
+1. **Update Discord**
+
+   On desktop, install the pending update (the download icon at the top right of the app). On mobile, update Discord from your app store.
+
+2. **Restart Discord**
+
+   On a computer, quit Discord completely. Closing the window is not enough if "Minimize to Tray" is on in Discord's Windows settings.
+
+3. **Invite the bot again**
+
+   Open [invite.coodo.xyz](https://api.coodo.xyz/go/invite?src=docs), pick your server and keep all the permissions the bot asks for. It lets StrawPoll add its commands to your server.
+
+4. **Allow application commands**
+
+   In your server settings, open **Roles**, choose `@everyone`, and in **Text Channel Permissions** turn on **Use Application Commands**.
+
+5. **Check the command permissions**
+
+   A server admin can turn commands off for some roles or channels. See [Command permissions](/help/permissions).
+
+</Steps>
+
+:::note
+Looking for `/quickpoll` in a server without StrawPoll? It comes with StrawPoll on your own account: see [/quickpoll](/polls/quickpoll).
+:::
+
+## Still not working?
+
+Join our [support server](https://discord.coodo.xyz) and we'll help you fix it. You can also run `/bug` to report it.

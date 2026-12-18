@@ -1,0 +1,11 @@
+/* Coodo blurple #4F4FFF, same as the dashboard */
+:root {
+  --sl-color-accent-low: #1a1a4d;
+  --sl-color-accent: #4f4fff;
+  --sl-color-accent-high: #c4c4ff;
+}
+:root[data-theme='light'] {
+  --sl-color-accent-low: #dcdcff;
+  --sl-color-accent: #4f4fff;
+  --sl-color-accent-high: #1e1e8a;
+}
